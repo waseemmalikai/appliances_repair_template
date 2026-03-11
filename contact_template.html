@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Modern Appliance Repair Services</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/inner_style.css">
+</head>
+<body>
+
+    <header class="site-header" id="siteHeader">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="ph-fill ph-wrench"></i>
+                <span class="logo-text">Fix<span class="highlight">Pro</span></span>
+            </div>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li>
+                        <a href="services_template.html">Services <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="single_service_template.html">Refrigerator Repair</a></li>
+                            <li><a href="single_service_template.html">Washer & Dryer</a></li>
+                            <li><a href="single_service_template.html">Oven Repair</a></li>
+                            <li><a href="single_service_template.html">HVAC & AC</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about_template.html">Why Us</a></li>
+                    <li><a href="blog_template.html">Blog</a></li>
+                    <li><a href="contact_template.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+1234567890" class="phone-link">
+                    <i class="ph ph-phone-call"></i>
+                    (555) 123-4567
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Get in touch to schedule a repair or request a quote.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding">
+        <div class="container contact-container">
+            
+            <div class="contact-info">
+                <h2>We're Here to Help</h2>
+                <p class="mb-4">Whether it's an emergency repair or a routine maintenance check, our team is ready to assist you. Fill out the form, or reach us directly via phone or email.</p>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="ph-fill ph-phone-call"></i></div>
+                    <div>
+                        <h4>Call Us 24/7</h4>
+                        <p>(555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i class="ph-fill ph-envelope"></i></div>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>service@fixpro.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="ph-fill ph-map-pin"></i></div>
+                    <div>
+                        <h4>Headquarters</h4>
+                        <p>123 Repair Lane, Tech City, TX 75001</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="ph-fill ph-clock"></i></div>
+                    <div>
+                        <h4>Operating Hours</h4>
+                        <p>Monday - Sunday: 8:00 AM - 10:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper shadow-lg rounded-image">
+                <h3>Request a Service</h3>
+                <form class="contact-form mt-4">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" class="form-control" placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" class="form-control" placeholder="Doe">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="(555) 000-0000">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="appliance">Appliance Type</label>
+                        <select id="appliance" class="form-control w-100">
+                            <option>Refrigerator</option>
+                            <option>Washing Machine</option>
+                            <option>Dryer</option>
+                            <option>Oven / Stove</option>
+                            <option>Dishwasher</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Describe the Issue</label>
+                        <textarea id="message" rows="4" class="form-control w-100" placeholder="E.g., Fridge is making a loud buzzing noise..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large w-100">Submit Request <i class="ph ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section m-0 p-0" style="height: 450px; background: var(--clr-bg-light); margin-top: 3rem;">
+        <!-- Replace this with a real Google Maps or OpenStreetMaps iframe -->
+        <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; border-top: 1px solid var(--clr-border);">
+            <div class="text-center text-muted">
+                <i class="ph-fill ph-map-pin" style="font-size: 3rem; color: var(--clr-primary); margin-bottom: 1rem;"></i>
+                <p>Google Maps Embed Goes Here</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 FixPro Appliance Repair. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/design_script.js"></script>
+</body>
+</html>
